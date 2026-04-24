@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yael's Apparel</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background: pink;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        section {
+            padding: 60px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            margin: 10px;
+            padding: 10px;
+            width: 180px;
+            text-align: center;
+            background: #fff0f5;
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: pink;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: hotpink;
+        }
+
+        footer {
+            background: pink;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Yael's Apparel</h1>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT US</a>
+        <a href="#services">SERVICES</a>
+        <a href="#order">ORDER FORM</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>HOME</h2>
+    <p>Welcome to Yael's Apparel! We offer affordable pre-loved clothing such as dresses,
+    t-shirts, polo shirts, and more.</p>
+
+    <p>We promote sustainable fashion by giving clothes a second life.</p>
+</section>
+
+<section id="about">
+    <h2>ABOUT US</h2>
+    <p>We sell quality pre-loved clothing that is clean and ready to wear.</p>
+</section>
+
+<section id="services">
+    <h2>SERVICES / PRE-LOVED ITEMS</h2>
+
+    <div class="items">
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Floral Dress</h3>
+            <p>₱120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Casual T-shirt</h3>
+            <p>₱80</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Polo Shirt</h3>
+            <p>₱150</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Denim Skirt</h3>
+            <p>₱130</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Crop Top</h3>
+            <p>₱90</p>
+        </div>
+    </div>
+</section>
+
+<section id="order">
+    <h2>ORDER FORM</h2>
+
+    <form onsubmit="placeOrder(event)">
+        <label>Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Address:</label>
+        <input type="text" id="address" required>
+
+        <label>Contact Number:</label>
+        <input type="text" id="contact" required>
+
+        <label>Item Name:</label>
+        <input type="text" id="item" required>
+
+        <label>Quantity:</label>
+        <input type="number" id="quantity" required>
+
+        <br><br>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>Copyright © 2026 Yael's Apparel</p>
+</footer>
+
+<script>
+function placeOrder(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let item = document.getElementById("item").value;
+    let quantity = document.getElementById("quantity").value;
+
+    alert("Thank you, " + name + "!\nYour order for " + quantity + " " + item + "(s) has been placed successfully.");
+}
+</script>
+
+</body>
+</html>
